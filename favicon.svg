@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Anabela Hotian">
+  <rect width="64" height="64" rx="14" fill="#1B4D5C" />
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#C6DDE3" stroke-opacity="0.28" stroke-width="1.5" />
+  <text x="32" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="600" letter-spacing="1.5" fill="#FAF9F6">AH</text>
+</svg>
